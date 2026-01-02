@@ -1,0 +1,5 @@
+[2026-01-02 14:00:00] INFO: Iniciando teste de stress no container da aplicação.
+[2026-01-02 14:00:05] INFO: Container app01 respondendo corretamente.
+[2026-01-02 14:00:10] WARN: Latência detectada no container db01.
+[2026-01-02 14:00:15] INFO: Auto Scaling acionado: 2 novos containers criados.
+[2026-01-02 14:00:20] INFO: Teste concluído - todos os containers operando normalmente.

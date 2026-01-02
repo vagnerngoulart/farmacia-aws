@@ -1,0 +1,23 @@
+Manual de Configuração - Plataforma Virtual de Farmácia
+
+1. Provisionamento
+   - Criar instâncias EC2
+   - Configurar Security Groups
+   - Deploy da aplicação
+
+2. Banco de Dados
+   - Criar instância RDS MySQL
+   - Criar banco 'farmacia' e tabelas
+   - Habilitar backups automáticos
+
+3. Armazenamento e Distribuição
+   - Criar bucket S3 para arquivos estáticos
+   - Configurar CloudFront para CDN
+
+4. Escalabilidade
+   - Configurar Auto Scaling
+   - Configurar Load Balancer
+
+5. Logs e Monitoramento
+   - Coletar logs de aplicação
+   - Configurar CloudWatch para alertas
